@@ -11,6 +11,12 @@ I combine hands-on experience in network infrastructure and technical support wi
 - 🤝 Open to opportunities in **IT infrastructure, network support, and backend development**
 - 🎓 B.Sc. in Information Technology, Saba University (2024)
 
+- 👀 I'm interested in **backend development, network infrastructure, and IoT systems** that solve real operational problems
+- 🌱 I'm currently learning **C# and ASP.NET Core** through a project-based roadmap
+- 💞️ I'm looking to collaborate on **open-source backend, web, and IoT projects**
+- 📫 How to reach me: [GitHub @AymanAlAsri](https://github.com/AymanAlAsri) · [LinkedIn](https://www.linkedin.com/in/ayman-al-asri)
+- 😄 Pronouns: **he/him**
+- ⚡ Fun fact: **I graduated with a 90% GPA and have built everything from a solar-panel IoT system to an airport operations platform**
 ## 🛠️ Technical Skills
 
 **Backend & Programming**
