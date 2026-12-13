@@ -6,13 +6,13 @@ I combine hands-on experience in network infrastructure and technical support wi
 
 ## 🚀 Currently
 
-- 🌱 Learning **C# and ASP.NET Core** through a project-based roadmap toward a Backend Developer role
-- 🔭 Building my portfolio with practical APIs, databases, authentication, testing, and deployment
+- 🌱 Working with **C# and ASP.NET Core** for backend development
+- 🔭 Building **APIs, database-driven systems, and IoT solutions**
 - 🤝 Open to opportunities in **IT infrastructure, network support, and backend development**
 - 🎓 B.Sc. in Information Technology, Saba University (2024)
 
 - 👀 I'm interested in **backend development, network infrastructure, and IoT systems** that solve real operational problems
-- 🌱 I'm currently learning **C# and ASP.NET Core** through a project-based roadmap
+- 🌱 I'm currently working with **C# and ASP.NET Core** for backend development
 - 💞️ I'm looking to collaborate on **open-source backend, web, and IoT projects**
 - 📫 How to reach me: [GitHub @AymanAlAsri](https://github.com/AymanAlAsri) · [LinkedIn](https://www.linkedin.com/in/ayman-al-asri)
 - 😄 Pronouns: **he/him**
@@ -48,15 +48,12 @@ A PHP/Laravel web platform for discovering and booking sports and entertainment 
 ### Saba Library Software Services
 A web platform developed to support library software services and digital access to resources.
 
-## 🎯 What I'm Building Toward
+## 💡 Areas of Expertise
 
-My current focus is becoming a job-ready Backend Developer by mastering:
-
-1. C# fundamentals and object-oriented programming
-2. ASP.NET Core Web APIs and Entity Framework Core
-3. Authentication, authorization, and secure API design
-4. Testing, Docker, CI/CD, and cloud deployment
-5. Production-quality portfolio projects with clean documentation
+- **Network Infrastructure:** MikroTik RouterOS and Cisco networking, VLANs, firewall and hotspot configuration, bandwidth management
+- **Systems & Technical Support:** Windows administration, hardware diagnostics, troubleshooting, and user support
+- **Software Development:** Web platforms with PHP/Laravel, REST APIs, MySQL database design, and Flutter applications
+- **IoT Solutions:** Sensor and microcontroller integration with real-time monitoring
 
 ## 📫 Connect With Me
 
